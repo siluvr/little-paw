@@ -1,4 +1,18 @@
 <!DOCTYPE html>
+<!--
+  THE LITTLE PAW GROOMING STUDIO · single self-contained page
+  ---------------------------------------------------------------
+  BEFORE LAUNCH, SEARCH THIS FILE FOR "EDIT" AND "TODO".
+  1. CONFIG (bottom of file): WhatsApp number, greeting, Instagram URL.
+  2. STARTING_PRICE (bottom of file): keep in step with the visible menu.
+  3. Every photograph: currently Pexels stock standing in for the studio's
+     own work. Swap the src, keep the width/height, update alt text.
+  4. Address, opening hours, phone, Instagram handle, FAQ answers (the
+     vaccination, cancellation and payment lines are samples).
+  5. The studio note quote ("Most dogs arrive a little unsure...") and the
+     line "Three years in Manchester..." are written for a placeholder;
+     check they match the studio's own voice.
+-->
 <html lang="en-GB">
 <head>
 <meta charset="utf-8">
@@ -9,6 +23,7 @@
 <meta name="theme-color" content="#1c1a19" media="(prefers-color-scheme: dark)">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://images.pexels.com">
 <link href="https://fonts.googleapis.com/css2?family=Literata:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
 <script src="js/head.js"></script>
 <link rel="stylesheet" href="css/styles.css">
@@ -48,7 +63,7 @@
 
     <!-- EDIT: swap for the studio's own photograph. 16:10, small top-right plate. -->
     <figure class="ph ph--16x10 hero-figure hero-figure--small" data-parallax="0.05">
-      <img src="images/6816841-900x560.jpg"
+      <img src="https://images.pexels.com/photos/6816841/pexels-photo-6816841.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=900&amp;h=560&amp;fit=crop"
            alt="A groomer trimming a small terrier on a grooming table"
            width="900" height="560" fetchpriority="high" decoding="async">
       <span class="ph-fb" aria-hidden="true">
@@ -59,7 +74,7 @@
 
     <!-- EDIT: swap for the studio's own photograph. 4:5 portrait, the tall plate. -->
     <figure class="ph ph--4x5 hero-figure hero-figure--tall" data-parallax="0.08">
-      <img src="images/35708965-900x1125.jpg"
+      <img src="https://images.pexels.com/photos/35708965/pexels-photo-35708965.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=900&amp;h=1125&amp;fit=crop"
            alt="A freshly groomed Yorkshire terrier looking towards the camera"
            width="900" height="1125" fetchpriority="high" decoding="async">
       <span class="ph-fb" aria-hidden="true">
@@ -92,7 +107,7 @@
       <!-- EDIT: swap for a wide photograph of the studio itself (16:10). -->
       <div class="about-photo-cell">
       <figure class="ph ph--16x10 about-photo delay-160" data-reveal>
-        <img src="images/19145878-1400x875.jpg"
+        <img src="https://images.pexels.com/photos/19145878/pexels-photo-19145878.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1400&amp;h=875&amp;fit=crop"
              alt="A cocker spaniel standing calmly on a grooming table while being brushed"
              width="1400" height="875" loading="lazy" decoding="async">
         <span class="ph-fb" aria-hidden="true">
@@ -138,7 +153,7 @@
     </blockquote>
     <!-- EDIT: swap for a photograph of your own dog mid-bath. -->
     <figure class="ph ph--4x5 quote-figure delay-160" data-reveal>
-      <img src="images/19145897-700x875.jpg"
+      <img src="https://images.pexels.com/photos/19145897/pexels-photo-19145897.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=700&amp;h=875&amp;fit=crop"
            alt="Hands washing a small dog in a grooming bath" width="700" height="875" loading="lazy" decoding="async">
       <span class="ph-fb" aria-hidden="true"><svg viewBox="0 0 48 48" fill="currentColor"><ellipse cx="16" cy="19" rx="4" ry="5"/><ellipse cx="32" cy="19" rx="4" ry="5"/><ellipse cx="8" cy="27" rx="3.4" ry="4"/><ellipse cx="40" cy="27" rx="3.4" ry="4"/><path d="M24 23c6 0 11 5 11 10 0 3-2.6 5-6 5-2 0-3.4-1-5-1s-3 1-5 1c-3.4 0-6-2-6-5 0-5 5-10 11-10z"/></svg><span>Studio photograph</span></span>
     </figure>
@@ -155,7 +170,7 @@
 
     <!-- EDIT: swap for a photograph of your own work (4:5 portrait). -->
     <figure class="ph ph--4x5 prices-figure delay-140" data-reveal>
-      <img src="images/19145873-700x875.jpg"
+      <img src="https://images.pexels.com/photos/19145873/pexels-photo-19145873.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=700&amp;h=875&amp;fit=crop"
            alt="A dark-coated poodle standing on a grooming table mid-trim"
            width="700" height="875" loading="lazy" decoding="async">
       <span class="ph-fb" aria-hidden="true">
@@ -217,47 +232,47 @@
          Keep the data-category attribute (full | puppy | bath) and write a truthful caption. -->
     <div class="cluster" id="cluster">
       <button class="tile" type="button" data-category="full" data-caption="Yorkshire terrier, full groom and tidy" aria-label="Open photograph: Yorkshire terrier, full groom and tidy">
-        <figure class="ph ph--3x4"><img src="images/35708965-700x933.jpg" alt="A groomed Yorkshire terrier with a ribbon in its topknot" width="700" height="933" loading="lazy" decoding="async"><span class="ph-fb" aria-hidden="true"><svg viewBox="0 0 48 48" fill="currentColor"><ellipse cx="16" cy="19" rx="4" ry="5"/><ellipse cx="32" cy="19" rx="4" ry="5"/><ellipse cx="8" cy="27" rx="3.4" ry="4"/><ellipse cx="40" cy="27" rx="3.4" ry="4"/><path d="M24 23c6 0 11 5 11 10 0 3-2.6 5-6 5-2 0-3.4-1-5-1s-3 1-5 1c-3.4 0-6-2-6-5 0-5 5-10 11-10z"/></svg><span>Studio photograph</span></span></figure>
+        <figure class="ph ph--3x4"><img src="https://images.pexels.com/photos/35708965/pexels-photo-35708965.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=700&amp;h=933&amp;fit=crop" alt="A groomed Yorkshire terrier with a ribbon in its topknot" width="700" height="933" loading="lazy" decoding="async"><span class="ph-fb" aria-hidden="true"><svg viewBox="0 0 48 48" fill="currentColor"><ellipse cx="16" cy="19" rx="4" ry="5"/><ellipse cx="32" cy="19" rx="4" ry="5"/><ellipse cx="8" cy="27" rx="3.4" ry="4"/><ellipse cx="40" cy="27" rx="3.4" ry="4"/><path d="M24 23c6 0 11 5 11 10 0 3-2.6 5-6 5-2 0-3.4-1-5-1s-3 1-5 1c-3.4 0-6-2-6-5 0-5 5-10 11-10z"/></svg><span>Studio photograph</span></span></figure>
         <span class="tile-caption">Yorkshire terrier, full groom and tidy</span>
       </button>
 
       <button class="tile" type="button" data-category="bath" data-caption="Bath time for a small dog" aria-label="Open photograph: Bath time for a small dog">
-        <figure class="ph ph--1x1"><img src="images/19145882-700x700.jpg" alt="A wet dog being washed at a grooming sink" width="700" height="700" loading="lazy" decoding="async"><span class="ph-fb" aria-hidden="true"><svg viewBox="0 0 48 48" fill="currentColor"><ellipse cx="16" cy="19" rx="4" ry="5"/><ellipse cx="32" cy="19" rx="4" ry="5"/><ellipse cx="8" cy="27" rx="3.4" ry="4"/><ellipse cx="40" cy="27" rx="3.4" ry="4"/><path d="M24 23c6 0 11 5 11 10 0 3-2.6 5-6 5-2 0-3.4-1-5-1s-3 1-5 1c-3.4 0-6-2-6-5 0-5 5-10 11-10z"/></svg><span>Studio photograph</span></span></figure>
+        <figure class="ph ph--1x1"><img src="https://images.pexels.com/photos/19145882/pexels-photo-19145882.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=700&amp;h=700&amp;fit=crop" alt="A wet dog being washed at a grooming sink" width="700" height="700" loading="lazy" decoding="async"><span class="ph-fb" aria-hidden="true"><svg viewBox="0 0 48 48" fill="currentColor"><ellipse cx="16" cy="19" rx="4" ry="5"/><ellipse cx="32" cy="19" rx="4" ry="5"/><ellipse cx="8" cy="27" rx="3.4" ry="4"/><ellipse cx="40" cy="27" rx="3.4" ry="4"/><path d="M24 23c6 0 11 5 11 10 0 3-2.6 5-6 5-2 0-3.4-1-5-1s-3 1-5 1c-3.4 0-6-2-6-5 0-5 5-10 11-10z"/></svg><span>Studio photograph</span></span></figure>
         <span class="tile-caption">Bath time for a small dog</span>
       </button>
 
       <button class="tile" type="button" data-category="full" data-caption="Cocker spaniel, bath and blow-dry" aria-label="Open photograph: Cocker spaniel, bath and blow-dry">
-        <figure class="ph ph--4x5"><img src="images/19145878-700x875.jpg" alt="A cocker spaniel having its ears brushed on a grooming table" width="700" height="875" loading="lazy" decoding="async"><span class="ph-fb" aria-hidden="true"><svg viewBox="0 0 48 48" fill="currentColor"><ellipse cx="16" cy="19" rx="4" ry="5"/><ellipse cx="32" cy="19" rx="4" ry="5"/><ellipse cx="8" cy="27" rx="3.4" ry="4"/><ellipse cx="40" cy="27" rx="3.4" ry="4"/><path d="M24 23c6 0 11 5 11 10 0 3-2.6 5-6 5-2 0-3.4-1-5-1s-3 1-5 1c-3.4 0-6-2-6-5 0-5 5-10 11-10z"/></svg><span>Studio photograph</span></span></figure>
+        <figure class="ph ph--4x5"><img src="https://images.pexels.com/photos/19145878/pexels-photo-19145878.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=700&amp;h=875&amp;fit=crop" alt="A cocker spaniel having its ears brushed on a grooming table" width="700" height="875" loading="lazy" decoding="async"><span class="ph-fb" aria-hidden="true"><svg viewBox="0 0 48 48" fill="currentColor"><ellipse cx="16" cy="19" rx="4" ry="5"/><ellipse cx="32" cy="19" rx="4" ry="5"/><ellipse cx="8" cy="27" rx="3.4" ry="4"/><ellipse cx="40" cy="27" rx="3.4" ry="4"/><path d="M24 23c6 0 11 5 11 10 0 3-2.6 5-6 5-2 0-3.4-1-5-1s-3 1-5 1c-3.4 0-6-2-6-5 0-5 5-10 11-10z"/></svg><span>Studio photograph</span></span></figure>
         <span class="tile-caption">Cocker spaniel, bath and blow-dry</span>
       </button>
 
       <button class="tile" type="button" data-category="puppy" data-caption="A young terrier's first trim" aria-label="Open photograph: A young terrier's first trim">
-        <figure class="ph ph--1x1"><img src="images/6816837-700x700.jpg" alt="A small young terrier standing still while a groomer trims its coat" width="700" height="700" loading="lazy" decoding="async"><span class="ph-fb" aria-hidden="true"><svg viewBox="0 0 48 48" fill="currentColor"><ellipse cx="16" cy="19" rx="4" ry="5"/><ellipse cx="32" cy="19" rx="4" ry="5"/><ellipse cx="8" cy="27" rx="3.4" ry="4"/><ellipse cx="40" cy="27" rx="3.4" ry="4"/><path d="M24 23c6 0 11 5 11 10 0 3-2.6 5-6 5-2 0-3.4-1-5-1s-3 1-5 1c-3.4 0-6-2-6-5 0-5 5-10 11-10z"/></svg><span>Studio photograph</span></span></figure>
+        <figure class="ph ph--1x1"><img src="https://images.pexels.com/photos/6816837/pexels-photo-6816837.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=700&amp;h=700&amp;fit=crop" alt="A small young terrier standing still while a groomer trims its coat" width="700" height="700" loading="lazy" decoding="async"><span class="ph-fb" aria-hidden="true"><svg viewBox="0 0 48 48" fill="currentColor"><ellipse cx="16" cy="19" rx="4" ry="5"/><ellipse cx="32" cy="19" rx="4" ry="5"/><ellipse cx="8" cy="27" rx="3.4" ry="4"/><ellipse cx="40" cy="27" rx="3.4" ry="4"/><path d="M24 23c6 0 11 5 11 10 0 3-2.6 5-6 5-2 0-3.4-1-5-1s-3 1-5 1c-3.4 0-6-2-6-5 0-5 5-10 11-10z"/></svg><span>Studio photograph</span></span></figure>
         <span class="tile-caption">A young terrier's first trim</span>
       </button>
 
       <button class="tile" type="button" data-category="full" data-caption="White terrier, clipped and finished" aria-label="Open photograph: White terrier, clipped and finished">
-        <figure class="ph ph--3x4"><img src="images/8498547-700x933.jpg" alt="A white terrier lying down while its coat is clipped" width="700" height="933" loading="lazy" decoding="async"><span class="ph-fb" aria-hidden="true"><svg viewBox="0 0 48 48" fill="currentColor"><ellipse cx="16" cy="19" rx="4" ry="5"/><ellipse cx="32" cy="19" rx="4" ry="5"/><ellipse cx="8" cy="27" rx="3.4" ry="4"/><ellipse cx="40" cy="27" rx="3.4" ry="4"/><path d="M24 23c6 0 11 5 11 10 0 3-2.6 5-6 5-2 0-3.4-1-5-1s-3 1-5 1c-3.4 0-6-2-6-5 0-5 5-10 11-10z"/></svg><span>Studio photograph</span></span></figure>
+        <figure class="ph ph--3x4"><img src="https://images.pexels.com/photos/8498547/pexels-photo-8498547.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=700&amp;h=933&amp;fit=crop" alt="A white terrier lying down while its coat is clipped" width="700" height="933" loading="lazy" decoding="async"><span class="ph-fb" aria-hidden="true"><svg viewBox="0 0 48 48" fill="currentColor"><ellipse cx="16" cy="19" rx="4" ry="5"/><ellipse cx="32" cy="19" rx="4" ry="5"/><ellipse cx="8" cy="27" rx="3.4" ry="4"/><ellipse cx="40" cy="27" rx="3.4" ry="4"/><path d="M24 23c6 0 11 5 11 10 0 3-2.6 5-6 5-2 0-3.4-1-5-1s-3 1-5 1c-3.4 0-6-2-6-5 0-5 5-10 11-10z"/></svg><span>Studio photograph</span></span></figure>
         <span class="tile-caption">White terrier, clipped and finished</span>
       </button>
 
       <button class="tile" type="button" data-category="bath" data-caption="Shih tzu, bath and tidy" aria-label="Open photograph: Shih tzu, bath and tidy">
-        <figure class="ph ph--4x5"><img src="images/19145881-700x875.jpg" alt="A wet shih tzu being washed in a grooming bath" width="700" height="875" loading="lazy" decoding="async"><span class="ph-fb" aria-hidden="true"><svg viewBox="0 0 48 48" fill="currentColor"><ellipse cx="16" cy="19" rx="4" ry="5"/><ellipse cx="32" cy="19" rx="4" ry="5"/><ellipse cx="8" cy="27" rx="3.4" ry="4"/><ellipse cx="40" cy="27" rx="3.4" ry="4"/><path d="M24 23c6 0 11 5 11 10 0 3-2.6 5-6 5-2 0-3.4-1-5-1s-3 1-5 1c-3.4 0-6-2-6-5 0-5 5-10 11-10z"/></svg><span>Studio photograph</span></span></figure>
+        <figure class="ph ph--4x5"><img src="https://images.pexels.com/photos/19145881/pexels-photo-19145881.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=700&amp;h=875&amp;fit=crop" alt="A wet shih tzu being washed in a grooming bath" width="700" height="875" loading="lazy" decoding="async"><span class="ph-fb" aria-hidden="true"><svg viewBox="0 0 48 48" fill="currentColor"><ellipse cx="16" cy="19" rx="4" ry="5"/><ellipse cx="32" cy="19" rx="4" ry="5"/><ellipse cx="8" cy="27" rx="3.4" ry="4"/><ellipse cx="40" cy="27" rx="3.4" ry="4"/><path d="M24 23c6 0 11 5 11 10 0 3-2.6 5-6 5-2 0-3.4-1-5-1s-3 1-5 1c-3.4 0-6-2-6-5 0-5 5-10 11-10z"/></svg><span>Studio photograph</span></span></figure>
         <span class="tile-caption">Shih tzu, bath and tidy</span>
       </button>
 
       <button class="tile" type="button" data-category="puppy" data-caption="First visit: a puppy meeting the dryer" aria-label="Open photograph: First visit, a puppy meeting the dryer">
-        <figure class="ph ph--1x1"><img src="images/6131008-700x700.jpg" alt="A small dog being introduced to grooming equipment at a salon" width="700" height="700" loading="lazy" decoding="async"><span class="ph-fb" aria-hidden="true"><svg viewBox="0 0 48 48" fill="currentColor"><ellipse cx="16" cy="19" rx="4" ry="5"/><ellipse cx="32" cy="19" rx="4" ry="5"/><ellipse cx="8" cy="27" rx="3.4" ry="4"/><ellipse cx="40" cy="27" rx="3.4" ry="4"/><path d="M24 23c6 0 11 5 11 10 0 3-2.6 5-6 5-2 0-3.4-1-5-1s-3 1-5 1c-3.4 0-6-2-6-5 0-5 5-10 11-10z"/></svg><span>Studio photograph</span></span></figure>
+        <figure class="ph ph--1x1"><img src="https://images.pexels.com/photos/6131008/pexels-photo-6131008.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=700&amp;h=700&amp;fit=crop" alt="A small dog being introduced to grooming equipment at a salon" width="700" height="700" loading="lazy" decoding="async"><span class="ph-fb" aria-hidden="true"><svg viewBox="0 0 48 48" fill="currentColor"><ellipse cx="16" cy="19" rx="4" ry="5"/><ellipse cx="32" cy="19" rx="4" ry="5"/><ellipse cx="8" cy="27" rx="3.4" ry="4"/><ellipse cx="40" cy="27" rx="3.4" ry="4"/><path d="M24 23c6 0 11 5 11 10 0 3-2.6 5-6 5-2 0-3.4-1-5-1s-3 1-5 1c-3.4 0-6-2-6-5 0-5 5-10 11-10z"/></svg><span>Studio photograph</span></span></figure>
         <span class="tile-caption">First visit: a puppy meeting the dryer</span>
       </button>
 
       <button class="tile" type="button" data-category="full" data-caption="Yorkshire terrier, full groom" aria-label="Open photograph: Yorkshire terrier, full groom">
-        <figure class="ph ph--3x4"><img src="images/36198409-700x933.jpg" alt="A Yorkshire terrier with a blue bow after grooming" width="700" height="933" loading="lazy" decoding="async"><span class="ph-fb" aria-hidden="true"><svg viewBox="0 0 48 48" fill="currentColor"><ellipse cx="16" cy="19" rx="4" ry="5"/><ellipse cx="32" cy="19" rx="4" ry="5"/><ellipse cx="8" cy="27" rx="3.4" ry="4"/><ellipse cx="40" cy="27" rx="3.4" ry="4"/><path d="M24 23c6 0 11 5 11 10 0 3-2.6 5-6 5-2 0-3.4-1-5-1s-3 1-5 1c-3.4 0-6-2-6-5 0-5 5-10 11-10z"/></svg><span>Studio photograph</span></span></figure>
+        <figure class="ph ph--3x4"><img src="https://images.pexels.com/photos/36198409/pexels-photo-36198409.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=700&amp;h=933&amp;fit=crop" alt="A Yorkshire terrier with a blue bow after grooming" width="700" height="933" loading="lazy" decoding="async"><span class="ph-fb" aria-hidden="true"><svg viewBox="0 0 48 48" fill="currentColor"><ellipse cx="16" cy="19" rx="4" ry="5"/><ellipse cx="32" cy="19" rx="4" ry="5"/><ellipse cx="8" cy="27" rx="3.4" ry="4"/><ellipse cx="40" cy="27" rx="3.4" ry="4"/><path d="M24 23c6 0 11 5 11 10 0 3-2.6 5-6 5-2 0-3.4-1-5-1s-3 1-5 1c-3.4 0-6-2-6-5 0-5 5-10 11-10z"/></svg><span>Studio photograph</span></span></figure>
         <span class="tile-caption">Yorkshire terrier, full groom</span>
       </button>
 
       <button class="tile" type="button" data-category="bath" data-caption="Brush-out on a double coat" aria-label="Open photograph: Brush-out on a double coat">
-        <figure class="ph ph--4x5"><img src="images/8498543-700x875.jpg" alt="A fluffy white dog lying on a wooden floor being brushed" width="700" height="875" loading="lazy" decoding="async"><span class="ph-fb" aria-hidden="true"><svg viewBox="0 0 48 48" fill="currentColor"><ellipse cx="16" cy="19" rx="4" ry="5"/><ellipse cx="32" cy="19" rx="4" ry="5"/><ellipse cx="8" cy="27" rx="3.4" ry="4"/><ellipse cx="40" cy="27" rx="3.4" ry="4"/><path d="M24 23c6 0 11 5 11 10 0 3-2.6 5-6 5-2 0-3.4-1-5-1s-3 1-5 1c-3.4 0-6-2-6-5 0-5 5-10 11-10z"/></svg><span>Studio photograph</span></span></figure>
+        <figure class="ph ph--4x5"><img src="https://images.pexels.com/photos/8498543/pexels-photo-8498543.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=700&amp;h=875&amp;fit=crop" alt="A fluffy white dog lying on a wooden floor being brushed" width="700" height="875" loading="lazy" decoding="async"><span class="ph-fb" aria-hidden="true"><svg viewBox="0 0 48 48" fill="currentColor"><ellipse cx="16" cy="19" rx="4" ry="5"/><ellipse cx="32" cy="19" rx="4" ry="5"/><ellipse cx="8" cy="27" rx="3.4" ry="4"/><ellipse cx="40" cy="27" rx="3.4" ry="4"/><path d="M24 23c6 0 11 5 11 10 0 3-2.6 5-6 5-2 0-3.4-1-5-1s-3 1-5 1c-3.4 0-6-2-6-5 0-5 5-10 11-10z"/></svg><span>Studio photograph</span></span></figure>
         <span class="tile-caption">Brush-out on a double coat</span>
       </button>
     </div>
@@ -312,13 +327,13 @@
     <div class="faq-photo">
       <!-- EDIT: a tall photograph of your own (3:4). -->
       <figure class="ph ph--3x4 delay-120" data-reveal>
-        <img src="images/19145885-900x1200.jpg"
+        <img src="https://images.pexels.com/photos/19145885/pexels-photo-19145885.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=900&amp;h=1200&amp;fit=crop"
              alt="A groomer holding a small dog steady while drying its coat"
              width="900" height="1200" loading="lazy" decoding="async">
         <span class="ph-fb" aria-hidden="true"><svg viewBox="0 0 48 48" fill="currentColor"><ellipse cx="16" cy="19" rx="4" ry="5"/><ellipse cx="32" cy="19" rx="4" ry="5"/><ellipse cx="8" cy="27" rx="3.4" ry="4"/><ellipse cx="40" cy="27" rx="3.4" ry="4"/><path d="M24 23c6 0 11 5 11 10 0 3-2.6 5-6 5-2 0-3.4-1-5-1s-3 1-5 1c-3.4 0-6-2-6-5 0-5 5-10 11-10z"/></svg><span>Studio photograph</span></span>
       </figure>
       <figure class="ph ph--1x1 faq-photo--small">
-        <img src="images/8498540-600x600.jpg"
+        <img src="https://images.pexels.com/photos/8498540/pexels-photo-8498540.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=600&amp;h=600&amp;fit=crop"
              alt="A small dog being dried with a hand-held dryer" width="600" height="600" loading="lazy" decoding="async">
         <span class="ph-fb" aria-hidden="true"><svg viewBox="0 0 48 48" fill="currentColor"><ellipse cx="16" cy="19" rx="4" ry="5"/><ellipse cx="32" cy="19" rx="4" ry="5"/><ellipse cx="8" cy="27" rx="3.4" ry="4"/><ellipse cx="40" cy="27" rx="3.4" ry="4"/><path d="M24 23c6 0 11 5 11 10 0 3-2.6 5-6 5-2 0-3.4-1-5-1s-3 1-5 1c-3.4 0-6-2-6-5 0-5 5-10 11-10z"/></svg><span>Studio photograph</span></span>
       </figure>
@@ -369,7 +384,7 @@
 
       <!-- EDIT: replace with a photograph of the shopfront or the studio door. -->
       <figure class="ph ph--1x1 contact-photo delay-140" data-reveal>
-        <img src="images/8498547-500x500.jpg"
+        <img src="https://images.pexels.com/photos/8498547/pexels-photo-8498547.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=500&amp;h=500&amp;fit=crop"
              alt="A white dog resting on the grooming table after its trim" width="500" height="500" loading="lazy" decoding="async">
         <span class="ph-fb" aria-hidden="true"><svg viewBox="0 0 48 48" fill="currentColor"><ellipse cx="16" cy="19" rx="4" ry="5"/><ellipse cx="32" cy="19" rx="4" ry="5"/><ellipse cx="8" cy="27" rx="3.4" ry="4"/><ellipse cx="40" cy="27" rx="3.4" ry="4"/><path d="M24 23c6 0 11 5 11 10 0 3-2.6 5-6 5-2 0-3.4-1-5-1s-3 1-5 1c-3.4 0-6-2-6-5 0-5 5-10 11-10z"/></svg><span>Studio photograph</span></span>
       </figure>
